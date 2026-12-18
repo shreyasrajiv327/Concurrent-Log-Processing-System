@@ -7,6 +7,14 @@ type Log struct {
 	Duration int // milliseconds
 }
 
+type Result struct {
+	LogID       int
+	WorkerID    int
+	Level       string
+	Success     bool
+	ProcessTime int
+}
+
 func GetLogs() []Log {
 	return []Log{
 		{1, "INFO", "User login successful", 120},
