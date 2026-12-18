@@ -49,4 +49,8 @@ func main() {
 		)
 	}
 
+	fmt.Printf("\nTotal Processed Logs: %d", totalProcessed)
+	fmt.Printf("\nError Counts: %d", errorCount)
+	fmt.Printf("\nWarning Count: %d", warningCount)
+
 }
